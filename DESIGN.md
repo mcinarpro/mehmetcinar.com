@@ -14,7 +14,7 @@ new element that adds colour "because it looks nice" breaks the system.
 
 ## Tokens
 
-Seven variables in `src/styles/theme.css`, exposed to Tailwind as `bg-*`, `text-*` and
+Eight variables in `src/styles/theme.css`, exposed to Tailwind as `bg-*`, `text-*` and
 `border-*` through `@theme inline`. Light values sit under `:root, [data-theme="light"]`,
 dark values under `[data-theme="dark"]`.
 
@@ -27,6 +27,7 @@ dark values under `[data-theme="dark"]`.
 | `muted`               | subtle fill                           | `oklch(0.97 0 0)`       | `oklch(0.24 0 0)`      |
 | `muted-foreground`    | secondary text                        | `oklch(0.51 0 0)`       | `oklch(0.76 0 0)`      |
 | `border`              | hairlines, dividers                   | `oklch(0.922 0 0)`      | `oklch(0.325 0 0)`     |
+| `logo-surface`        | tile behind a third-party logo        | `oklch(1 0 0)`          | `oklch(1 0 0)`         |
 
 `accent-foreground` is dark in the dark theme on purpose: white on the lighter dark-theme blue
 falls to about 3:1.

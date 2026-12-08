@@ -1,0 +1,66 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import type { Screenshot } from "@/data/cv";
+
+type Props = {
+  /** Text before the linked name, such as a job title or a degree. */
+  title?: string;
+  name: string;
+  href: string;
+  logo?: ImageMetadata;
+  /** Dates and location: secondary text. */
+  meta: string;
+  paragraphs?: string[];
+  technologies?: string;
+  screenshot?: Screenshot;
+};
+
+const {
+  title,
+  name,
+  href,
+  logo,
+  meta,
+  paragraphs = [],
+  technologies,
+  screenshot,
+} = Astro.props;
+---
+
+<h3 class="flex items-start gap-2">
+  {
+    logo && (
+      <span class="bg-logo-surface border-border mt-1 flex size-6 shrink-0 items-center justify-center border">
+        <Image
+          src={logo}
+          alt=""
+          width={16}
+          height={16}
+          layout="fixed"
+          class="m-0 size-4 border-0 object-contain"
+        />
+      </span>
+    )
+  }
+  <span>{title && `${title}, `}<a href={href}>{name}</a></span>
+</h3>
+<p class="text-muted-foreground">{meta}</p>
+{paragraphs.map(paragraph => <p>{paragraph}</p>)}
+{
+  technologies && (
+    <p>
+      <em>{technologies}</em>
+    </p>
+  )
+}
+{
+  screenshot && (
+    <Image
+      src={screenshot.src}
+      alt={screenshot.alt}
+      width={448}
+      class="mx-0 mt-4 mb-0"
+    />
+  )
+}
