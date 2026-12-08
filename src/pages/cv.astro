@@ -1,0 +1,130 @@
+---
+import { Image } from "astro:assets";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import Main from "@/components/Main.astro";
+import Footer from "@/components/Footer.astro";
+import Socials from "@/components/Socials.astro";
+import CvEntry from "@/components/CvEntry.astro";
+import config from "@/config";
+import {
+  page,
+  profile,
+  summary,
+  positions,
+  education,
+  skills,
+  languages,
+  clientProjects,
+} from "@/data/cv";
+---
+
+<Layout
+  title={`${page.title} | ${config.site.title}`}
+  description={page.description}
+>
+  <Header />
+
+  <Breadcrumb />
+
+  <Main pageTitle={page.title} class="app-prose">
+    <div data-pagefind-body>
+      <div class="flex items-start gap-4">
+        <Image
+          src={profile.portrait.src}
+          alt={profile.portrait.alt}
+          width={128}
+          height={128}
+          layout="fixed"
+          loading="eager"
+          class="m-0 size-24 shrink-0 sm:size-32"
+        />
+        <div>
+          <p class="mt-0"><strong>{profile.name}</strong></p>
+          <p>{profile.headline}</p>
+          <p class="text-muted-foreground mb-0">{profile.location}</p>
+        </div>
+      </div>
+
+      <h2>Summary</h2>
+      <p set:html={summary} />
+
+      <h2>Work experience</h2>
+      {
+        positions.map(position => (
+          <CvEntry
+            title={position.title}
+            name={position.company}
+            href={position.href}
+            logo={position.logo}
+            meta={`${position.dates} · ${position.location}`}
+            paragraphs={position.description}
+          />
+        ))
+      }
+
+      <h2>Education</h2>
+      {
+        education.map(entry => (
+          <CvEntry
+            title={entry.degree}
+            name={entry.school}
+            href={entry.href}
+            logo={entry.logo}
+            meta={entry.dates}
+          />
+        ))
+      }
+
+      <h2>Skills</h2>
+      <ul class="flex list-none flex-wrap gap-x-5 gap-y-2 ps-0">
+        {
+          skills.map(skill => (
+            <li class="m-0 flex items-center gap-2 ps-0">
+              <Image
+                src={skill.icon}
+                alt=""
+                width={16}
+                height={16}
+                layout="fixed"
+                class="m-0 size-4 border-0 object-contain"
+              />
+              {skill.name}
+            </li>
+          ))
+        }
+      </ul>
+
+      <h2>Languages</h2>
+      <ul>
+        {
+          languages.map(language => (
+            <li>
+              {language.name} – {language.level}
+            </li>
+          ))
+        }
+      </ul>
+
+      <h2>Client projects</h2>
+      {
+        clientProjects.map(project => (
+          <CvEntry
+            name={project.name}
+            href={project.href}
+            meta={project.dates}
+            paragraphs={[project.description]}
+            technologies={project.technologies}
+            screenshot={project.screenshot}
+          />
+        ))
+      }
+    </div>
+
+    <h2>Contact</h2>
+    <Socials />
+  </Main>
+
+  <Footer />
+</Layout>

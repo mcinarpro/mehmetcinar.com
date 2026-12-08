@@ -20,6 +20,15 @@ _Avoid_: Unpublished post, WIP
 Something Mehmet built, presented on the Projects page. It has no publication date.
 _Avoid_: Portfolio item, work, case study
 
+**CV**:
+The page that presents Mehmet's professional history: positions, education, skills, languages
+and Client projects.
+_Avoid_: Resume, curriculum vitae
+
+**Client project**:
+Work Mehmet did for an employer or a client, listed on the CV. It is not a Project.
+_Avoid_: Project, reference, case study
+
 **Tag**:
 A label that groups Posts by subject. Today: `electricity` and `dev`.
 _Avoid_: Category, topic
