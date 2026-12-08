@@ -16,7 +16,7 @@ bun.
 | ------------------------ | ---------------------------------------------------------- |
 | `astro-paper.config.ts`  | Site identity, features, socials, share links              |
 | `src/content/posts/`     | Posts, in Markdown or MDX                                  |
-| `src/content/pages/`     | Standalone pages rendered from Markdown (About)            |
+| `src/content/pages/`     | Standalone pages rendered from Markdown (About, CV, Newsletter, Privacy, Projects) |
 | `src/styles/theme.css`   | Colour tokens for both themes                              |
 | `src/pages/`             | Routes, including RSS, OG images and search                |
 | `astro.config.ts`        | Markdown pipeline, code themes, fonts                      |

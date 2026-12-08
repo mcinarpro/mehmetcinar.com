@@ -5,6 +5,7 @@ export interface UIStrings {
     tags: string;
     projects: string;
     about: string;
+    cv: string;
     archives: string;
     search: string;
   };
