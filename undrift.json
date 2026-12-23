@@ -1,5 +1,6 @@
 {
-  "name": "mehmetcinar.com",
+  "name": "Site",
+  "group": "mehmetcinar.com",
   "what": "My site: posts on learning electricity from zero, and on development tooling",
   "brand": {
     "logo": "public/favicon.svg",
@@ -11,10 +12,8 @@
   "status": {
     "name": "on hold"
   },
-  "repos": ["mehmetcinar.com", "shorts", "learn.mehmetcinar.com"],
   "runs": [
-    { "name": "Site", "url": "https://mehmetcinar.com" },
-    { "name": "Learn", "url": "https://learn.mehmetcinar.com" }
+    { "name": "Site", "url": "https://mehmetcinar.com" }
   ],
   "stack": ["Astro", "AstroPaper", "Tailwind CSS", "Cloudflare Workers"]
 }
