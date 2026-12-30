@@ -1,7 +1,7 @@
 # Side apps live on their own subdomain, in their own repo
 
 An app that is not the Site itself – a tool, a tracker, a test of some technology – gets its
-own repository named after its address (`learn.mehmetcinar.com`), its own Cloudflare Worker, and
+own repository named after its address (`<name>.mehmetcinar.com`), its own Cloudflare Worker, and
 its own subdomain of mehmetcinar.com. The Site only links to it, from the Projects page and from
 the Posts that talk about it. This repo never takes an app's code, dependencies or design.
 
