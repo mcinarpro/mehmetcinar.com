@@ -1,6 +1,5 @@
 {
-  "name": "Site",
-  "group": "mehmetcinar.com",
+  "name": "mehmetcinar.com",
   "what": "My site: posts on learning electricity from zero, and on development tooling",
   "brand": {
     "logo": "public/favicon.svg",
