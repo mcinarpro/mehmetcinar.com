@@ -6,11 +6,14 @@ tags: [dev]
 draft: false
 ---
 
+> **Update, 30 December 2026:** I never used the tracker, so I took it offline. The code is
+> archived on GitHub:
+> [github.com/mcinarpro/learn.mehmetcinar.com](https://github.com/mcinarpro/learn.mehmetcinar.com).
+
 I want to learn electricity from zero. Evening classes or a real training course are not an
 option: I do not have much time. But I am interested, so I will move forward at my own pace.
 
-No course fit my life, so I built my own curriculum – and a tracker that keeps me honest:
-[learn.mehmetcinar.com](https://learn.mehmetcinar.com).
+No course fit my life, so I built my own curriculum – and a tracker that keeps me honest.
 
 ## A curriculum made to measure
 
