@@ -2,7 +2,7 @@
   "name": "mehmetcinar.com",
   "what": "My site: posts on learning electricity from zero, and on development tooling",
   "brand": {
-    "logo": "public/favicon.svg",
+    "logo": "undrift/logo.svg",
     "color": "#171717"
   },
   "stage": {

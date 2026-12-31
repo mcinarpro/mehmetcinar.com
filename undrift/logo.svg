@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- The monogram of public/favicon.svg, in one round line with more room. Undrift shows it at 20 px. -->
+  <rect width="256" height="256" rx="57" fill="#171717"/>
+  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="22" d="M48 172V84L80 139.4L112 84V172M206 98A36 44 0 1 0 206 158"/>
+  </g>
+</svg>
