@@ -8,9 +8,6 @@
   "stage": {
     "name": "production"
   },
-  "status": {
-    "name": "on hold"
-  },
   "runs": [
     { "name": "Site", "url": "https://mehmetcinar.com" }
   ],
